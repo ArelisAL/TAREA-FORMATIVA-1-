@@ -23,3 +23,13 @@ export const getEquipoById = async (req, res) => {
         res.status(500).json({ error: 'Error al obtener el equipo' });
     }
 };
+export const createnuevoEquipo = async (req, res) => {
+    try {
+        const { nombre, ciudad, pais, estadio, fundacion } = req.body;
+        const nuevoEquipo = await Equipos.create({ nombre, ciudad, pais, estadio, fundacion });
+        res.status(201).json(nuevoEquipo);
+    }
+    catch (error) {
+        res.status(500).json({ error: 'Error al crear el equipo' });
+    }
+};
