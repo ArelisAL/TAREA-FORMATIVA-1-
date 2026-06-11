@@ -1,31 +1,37 @@
-import {dataTypes, Model} from 'sequelize';
-import {sequelize} from '../db/conexion.js';   
+import { DataTypes } from 'sequelize';
+import { sequelize } from '../db/conexion.js';
 
-export const EquiposModel = sequelize.define('equipos', {
+export const Equipo = sequelize.define(
+  'Equipo',
+  {
     id: {
-        type: dataTypes.INTEGER,
-        primaryKey: true,
-        autoIncrement: true
+      type: DataTypes.INTEGER,
+      autoIncrement: true,
+      primaryKey: true,
     },
     nombre: {
-        type: dataTypes.STRING,
-        allowNull: false
+      type: DataTypes.STRING,
+      allowNull: false,
     },
     ciudad: {
-        type: dataTypes.STRING,
-        allowNull: false
+      type: DataTypes.STRING,
+      allowNull: false,
     },
     pais: {
-        type: dataTypes.STRING,
-        allowNull: false
+      type: DataTypes.STRING,
+      allowNull: false,
     },
     estadio: {
-        type: dataTypes.STRING,
-        allowNull: false
+      type: DataTypes.STRING,
+      allowNull: false,
     },
-    fundacion: {
-        type: dataTypes.INTEGER,
-        allowNull: false
-    }
-
-});
+    anioFundacion: {
+      type: DataTypes.INTEGER,
+      allowNull: false,
+    },
+  },
+  {
+    tableName: 'equipos',
+    timestamps: false, // Desactivado para simplificar la tabla según la estructura clásica
+  },
+);
