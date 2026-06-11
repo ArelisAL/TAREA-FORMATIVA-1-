@@ -12,7 +12,7 @@ export const sequelize = new Sequelize(
     DB_PASSWORD, 
     {
         host: DB_HOST,
-        dialect: 'mysql', // Aquí puedes usar la variable DB_CONNECTION si prefieres
+        dialect: 'mysql', 
         port: 3306
     }
 );

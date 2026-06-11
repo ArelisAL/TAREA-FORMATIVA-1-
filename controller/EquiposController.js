@@ -31,7 +31,6 @@ export const createEquipo = async (req, res) => {
     try {
         const { nombre, ciudad, pais, estadio, anioFundacion } = req.body;
         
-        // Validación manual de campos para mitigar errores de datos vacíos
         if (!nombre || !ciudad || !pais || !estadio || !anioFundacion) {
             return res.status(400).json({ error: 'Todos los campos son obligatorios' });
         }

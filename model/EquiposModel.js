@@ -32,6 +32,6 @@ export const Equipo = sequelize.define(
   },
   {
     tableName: 'equipos',
-    timestamps: false, // Desactivado para simplificar la tabla según la estructura clásica
+    timestamps: false, 
   },
 );
